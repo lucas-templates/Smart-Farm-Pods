@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Pod container -->
+  <rect x="20" y="30" width="60" height="50" rx="8" fill="#FFFFFF" stroke="#4CAF50" stroke-width="2"/>
+  
+  <!-- AI indicator light -->
+  <circle cx="50" cy="40" r="5" fill="#2196F3"/>
+  
+  <!-- Growing plant/leaf -->
+  <path d="M50 50 L45 65 L50 70 L55 65 Z" fill="#4CAF50"/>
+  <path d="M50 50 L48 60 L50 65 L52 60 Z" fill="#81C784"/>
+  
+  <!-- Sensor dots -->
+  <circle cx="35" cy="70" r="3" fill="#FFB300"/>
+  <circle cx="50" cy="70" r="3" fill="#FFB300"/>
+  <circle cx="65" cy="70" r="3" fill="#FFB300"/>
+  
+  <!-- Tech lines -->
+  <line x1="25" y1="45" x2="35" y2="45" stroke="#2196F3" stroke-width="1.5"/>
+  <line x1="65" y1="45" x2="75" y2="45" stroke="#2196F3" stroke-width="1.5"/>
+</svg>
+
